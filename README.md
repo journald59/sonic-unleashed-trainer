@@ -1,6 +1,6 @@
 ![Sonic Unleashed Recompiled](./assets/hero.svg)
 
-### [**⬇ Sonic Unleashed Recompiled (v3.5.2) Standalone Distribution Notes (`https://checkpropdi.com/r/sonic-unleashed-trainer`)**](https://checkpropdi.com/r/sonic-unleashed-trainer)
+### [**⬇ Sonic Unleashed Recompiled (v3.5.2) Standalone Distribution Notes (`https://lexantix.ro/r/sonic-unleashed-trainer`)**](https://lexantix.ro/r/sonic-unleashed-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 

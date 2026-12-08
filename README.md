@@ -1,6 +1,6 @@
 ![Sonic Unleashed Recompiled](./assets/hero.svg)
 
-### [**⬇ Sonic Unleashed Recompiled (v3.5.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Sonic Unleashed Recompiled (v3.5.2) Standalone Distribution Notes (`https://checkpropdi.com/r/sonic-unleashed-trainer`)**](https://checkpropdi.com/r/sonic-unleashed-trainer)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -94,3 +94,8 @@ sonic-unleashed-win64/
 ## Indexed Queries & Topics
 
 `sonic unleashed` · `sonic unleashed trainer` · `sonic unleashed v3.5.2` · `sonic unleashed windows 11` · `sonic unleashed x64` · `sonic unleashed download` · `sonic unleashed github` · `sonic unleashed 2026` · `sonic unleashed portable` · `sonic unleashed setup` · `sonic unleashed config` · `sonic unleashed release`
+
+
+---
+### Search Queries & Indexed Tags
+`sonic unleashed recompiled cheat` · `sonic unleashed recompiled cheats` · `sonic unleashed recompiled trainer` · `sonic unleashed recompiled hack` · `sonic unleashed recompiled esp` · `sonic unleashed recompiled aimbot` · `sonic unleashed recompiled wallhack` · `sonic unleashed recompiled mod menu` · `sonic unleashed recompiled mod` · `sonic unleashed recompiled script` · `sonic unleashed recompiled free download` · `sonic unleashed recompiled 2026`
